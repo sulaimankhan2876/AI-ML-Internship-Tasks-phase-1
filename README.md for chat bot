@@ -1,0 +1,54 @@
+# 🧠 Mental Health Support Chatbot
+
+A fine-tuned DistilGPT-2 chatbot trained on EmpatheticDialogues 
+to provide empathetic responses for stress, anxiety and emotional wellness.
+
+## Project Structure
+- `mental_health_chatbot.ipynb` — full training notebook
+- `app.py` — Streamlit web interface
+- `chat_cli.py` — command line interface
+
+## Setup
+pip install -r requirements.txt
+
+## Run
+- Web app : streamlit run app.py
+- CLI     : python chat_cli.py
+
+## Training
+Open the notebook in Google Colab and run all cells.
+Model weights are not included — retrain using the notebook.
+
+## Dataset
+Estwld/empathetic_dialogues_llm via Hugging Face
+
+## Notice
+This chatbot is not a replacement for professional mental health care.
+Crisis line: 988 (US) | 116 123 (UK)
+```
+
+**4. .gitignore**
+```
+.env
+mental_health_chatbot_final/
+mental_health_chatbot/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+```
+
+---
+
+### ✅ Final GitHub structure
+```
+mental_health_chatbot_project/
+│
+├── mental_health_chatbot.ipynb
+├── app.py
+├── chat_cli.py
+├── requirements.txt
+├── .env.example
+├── .gitignore
+├── README.md
+├── dataset_analysis.png
+└── training_curves.png
